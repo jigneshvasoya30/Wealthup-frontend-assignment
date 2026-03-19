@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #3d82f6;
+  --color-brand-dark: #1e293b;
+  --color-brand-light: #f8fafc;
+  --color-brand-accent: #cfe8f7;
+
+  --background-image-hero-gradient: linear-gradient(to bottom, #f8fafc, #cfe8f7);
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+
+  --shadow-glass: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+}
+
+:root {
+  --background: #f8fafc;
+  --foreground: #1e293b;
+}
+
+@layer base {
+  body {
+    @apply antialiased overflow-x-hidden;
+    background: linear-gradient(257deg, rgba(248, 250, 252, 1) 0%, rgba(207, 230, 247, 1) 50%, rgba(248, 250, 252, 1) 100%);
+    background-attachment: fixed;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-glass;
+  }
+
+  .hero-gradient {
+    background: linear-gradient(257deg, rgba(248, 250, 252, 1) 0%, rgba(207, 230, 247, 1) 50%, rgba(248, 250, 252, 1) 100%);
+  }
+
+  .logo-gray-tint {
+    filter: brightness(0) saturate(100%) invert(45%) sepia(10%) grow-0 opacity-60;
+    /* Adjust to get a nice gray */
+  }
+}
